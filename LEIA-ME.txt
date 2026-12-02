@@ -1,0 +1,20 @@
+SELOS PARA ASSINATURA DE E-MAIL
+
+7 variantes em PNG com transparência ao redor dos selos.
+A área branca interna faz parte da arte oficial e foi preservada.
+
+Arquivos principais: altura de 160 px, com selos de aproximadamente 120 px.
+Um selo: 160 x 160 px. Dois selos: 320 x 160 px. Três selos: 480 x 160 px.
+A margem de 20 px ao redor de cada selo faz parte do arquivo.
+
+COMO USAR
+Insira o PNG desejado como imagem na assinatura do seu e-mail.
+Os arquivos principais podem ser usados no tamanho original.
+Os arquivos da pasta alta-resolucao-2x têm o dobro de pixels: exiba-os com altura de 160 px, mantendo a proporção.
+Escolha a combinação correspondente às certificações da pessoa.
+
+FONTE
+Vetores utilizados na página oficial: https://anbimaedu.com.br/certificacoes
+Pacote oficial: https://anbimaedu.com.br/central-documentos
+Preparação: 02/12/2026.
+Os caminhos, textos e cores dos vetores foram preservados. Somente a disposição e o tamanho de exportação foram definidos para a assinatura.
